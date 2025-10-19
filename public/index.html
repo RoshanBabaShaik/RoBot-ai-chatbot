@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RO-BOT</title>
+
+    <link rel="icon" type="image/png" href="/images/logo.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+    <div class="main-container">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h3>History</h3>
+                <button class="close-sidebar-btn">
+                    <span class="material-symbols-rounded">close</span>
+                </button>
+            </div>
+            <div class="new-chat-container">
+                <button class="new-chat-btn">
+                    <span class="material-symbols-rounded">add</span>
+                    <span>New Chat</span>
+                </button>
+            </div>
+            <div class="chat-history-list">
+                </div>
+        </div>
+
+        <div class="chatbot-popup full-page">
+            <div class="main-header">
+                <button class="menu-toggle-btn">
+                    <span class="material-symbols-rounded">menu</span>
+                </button>
+                <div class="header-title">
+                    <span class="animated-icon material-symbols-rounded">psychology_alt</span>
+                    <h1 class="main-title-text">Ro-BoT</h1>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot"></div>
+                    <span class="status-text">Online</span>
+                </div>
+            </div>
+
+            <div class="chat-body">
+                <div class="message bot-message" id="initial-welcome">
+                    <img src="images/logo.png" alt="RO-BOT Avatar" class="bot-avatar">
+                    <div class="message-text">Hello! I'm <strong>RO-BOT</strong>, ready to assist you.</div>
+                </div>
+                <div class="quick-links-container">
+                    <h3 class="quick-links-title">Try asking me...</h3>
+                    <div class="links-wrapper">
+                        <button class="quick-link">Explain Quantum Computing</button>
+                        <button class="quick-link">Write a Python script for a timer</button>
+                        <button class="quick-link">Suggest a good sci-fi movie</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-footer">
+                <div id="attachment-preview"></div>
+                <form action="#" class="chat-form">
+                    <textarea placeholder="Message..." class="message-input"></textarea>
+                    <div class="chat-controls">
+                        <input type="file" id="file-input" accept="image/*, .pdf, .txt" style="display: none;">
+                        <button type="button" id="emoji-button" title="Emoji"><span class="material-symbols-rounded">sentiment_satisfied</span></button>
+                        <button type="button" id="attach-file-button" title="Attach File"><span class="material-symbols-rounded">attach_file</span></button>
+                        <button type="submit" id="send-message" title="Send Message"><span class="material-symbols-rounded">arrow_upward</span></button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.worker.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
